@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Store | Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">E-Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main id="profileSection">
+    <h2>User Profile</h2>
+    <form id="signinForm">
+      <input type="text" id="username" placeholder="Enter your name" required>
+      <button type="submit">Sign In</button>
+    </form>
+    <div id="profileContent" style="display:none;">
+      <p>Welcome, <span id="profileName"></span></p>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 E-Store | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
